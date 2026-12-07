@@ -1,0 +1,10 @@
+opencv-python
+dlib
+scipy
+imutils
+pillow
+numpy
+firebase-admin
+pandas
+matplotlib
+seaborn

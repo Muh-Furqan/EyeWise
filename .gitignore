@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local archive (legacy drafts, private keys, participant data, videos)
+archive/
+
+# Secrets & Firebase Credentials (NEVER commit)
+.env
+*firebase-adminsdk*.json
+firebase_config.json
+
+# Large Model & Video Files (exceeds or bloats GitHub limits)
+*.dat
+*.mp4
+*.avi
+*.mov
+videos/
+Smartwatch-investigation/videos/
+
+# Participant Data, Ethics & Raw Experiment Logs (Privacy / PII)
+Ethical Review.docx
+EYEWISE-Online partisipant feedback.csv
+Lab. Experiment (240724)/
+results/
+Smartwatch-investigation/results/
+Untitled Document
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

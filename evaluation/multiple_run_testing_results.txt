@@ -1,0 +1,1190 @@
+Selected time=1 minute
+Run 1st
+System start time: 2024-07-06 09:50:29.154
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 09:51:29.373
+=================================
+CPU Usage: 0.0%
+Memory Usage: 52.7%
+Disk Read/Write: 11028966400/3463385088 bytes
+Network Sent/Recv: 23213239/168985375 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 09:52:29.384
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.8%
+Disk Read/Write: 11036642304/3483202560 bytes
+Network Sent/Recv: 23514902/173108539 bytes
+=================================
+15
+selected delay time is= 2000
+the bar showing time: 2024-07-06 09:53:29.470
+=================================Good job!
+
+CPU Usage: 0.0%
+Memory Usage: 47.6%
+Disk Read/Write: 11036980736/3497829376 bytes
+Network Sent/Recv: 23593818/175466406 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 09:54:29.505
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.6%
+Disk Read/Write: 11037810688/3502777344 bytes
+Network Sent/Recv: 23670978/176886785 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 09:55:29.548
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.5%
+Disk Read/Write: 11037974528/3506529280 bytes
+Network Sent/Recv: 23732737/178019576 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 09:56:29.586
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.6%
+Disk Read/Write: 11038277632/3508896768 bytes
+Network Sent/Recv: 23798478/179521218 bytes
+=================================
+[Finished in 433.2s]
+=======================================================================================================
+Run 2nd
+System start time: 2024-07-06 09:58:02.080
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 09:59:02.340
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.8%
+Disk Read/Write: 11039440896/3523130368 bytes
+Network Sent/Recv: 24027221/182906638 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:00:02.290
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.2%
+Disk Read/Write: 11040276480/3527238656 bytes
+Network Sent/Recv: 24122024/184341123 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:01:02.355
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.9%
+Disk Read/Write: 11040441856/3529884672 bytes
+Network Sent/Recv: 24200191/185631475 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:02:02.383
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.9%
+Disk Read/Write: 11040683520/3536307200 bytes
+Network Sent/Recv: 24271632/186947071 bytes
+=================================
+15
+selected delay time is=Blink more often 2000
+
+the bar showing time: 2024-07-06 10:03:02.451
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.9%
+Disk Read/Write: 11040847360/3538486272 bytes
+Network Sent/Recv: 24338191/188254970 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:04:02.339
+=================================
+CPU Usage: 0.0%
+Memory Usage: 50.0%
+Disk Read/Write: 11041282048/3558557184 bytes
+Network Sent/Recv: 24479237/189710478 bytes
+=================================
+[Finished in 396.9s]
+=======================================================================================================
+Run 3rd
+System start time: 2024-07-06 10:05:06.569
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:06:06.713
+=================================
+CPU Usage: 0.0%
+Memory Usage: 49.9%
+Disk Read/Write: 11042435584/3584505856 bytes
+Network Sent/Recv: 24761617/192426315 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:07:06.728
+=================================
+CPU Usage: 0.0%
+Memory Usage: 49.8%
+Disk Read/Write: 11042714112/3589470208 bytes
+Network Sent/Recv: 24838892/193781513 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:08:06.748
+=================================
+CPU Usage: 0.0%
+Memory Usage: 49.0%
+Disk Read/Write: 11042746880/3596797952 bytes
+Network Sent/Recv: 24902406/195107312 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:09:06.793
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.1%
+Disk Read/Write: 11042746880/3598362624 bytes
+Network Sent/Recv: 24968254/196431055 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:10:06.778
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.5%
+Disk Read/Write: 11042828800/3603126272 bytes
+Network Sent/Recv: 25041735/197718945 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:11:06.797
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.5%
+Disk Read/Write: 11042927104/3605510144 bytes
+Network Sent/Recv: 25115727/199031452 bytes
+=================================
+[Finished in 396.2s]
+=======================================================================================================
+Run 4th
+System start time: 2024-07-06 10:11:59.067
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:12:59.217
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.1%
+Disk Read/Write: 11043242496/3610441728 bytes
+Network Sent/Recv: 25293356/201472077 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:13:59.236
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.2%
+Disk Read/Write: 11043275264/3613722624 bytes
+Network Sent/Recv: 25368978/202949513 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:14:59.252
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.8%
+Disk Read/Write: 11053838848/3626293248 bytes
+Network Sent/Recv: 25513388/204421380 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:15:59.384
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.9%
+Disk Read/Write: 11054035456/3636869120 bytes
+Network Sent/Recv: 25584143/205920051 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:16:59.296
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.4%
+Disk Read/Write: 11060901376/3645900800 bytes
+Network Sent/Recv: 25785837/207217018 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:17:59.406
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.6%
+Disk Read/Write: 11064959488/3656310272 bytes
+Network Sent/Recv: 25873413/208714247 bytes
+=================================
+[Finished in 380.6s]
+=======================================================================================================
+Run 5th
+System start time: 2024-07-06 10:18:41.586
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:19:41.829
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.7%
+Disk Read/Write: 11065420800/3666048512 bytes
+Network Sent/Recv: 26082899/211082829 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:20:41.816
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.6%
+Disk Read/Write: 11065542656/3670722048 bytes
+Network Sent/Recv: 26156474/212450281 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:21:41.855
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.4%
+Disk Read/Write: 11066591232/3676825088 bytes
+Network Sent/Recv: 26214045/213556947 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:22:41.865
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.6%
+Disk Read/Write: 11066673152/3681904128 bytes
+Network Sent/Recv: 26291647/215037062 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:23:41.874
+=================================
+CPU Usage: 0.0%
+Memory Usage: 49.0%
+Disk Read/Write: 11066689536/3685709312 bytes
+Network Sent/Recv: 26352427/216366743 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:24:41.944
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.5%
+Disk Read/Write: 11066738688/3691456000 bytes
+Network Sent/Recv: 26429173/217643493 bytes
+=================================
+[Finished in 383.2s]
+=======================================================================================================
+Run 6th
+System start time: 2024-07-06 10:25:21.885
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:26:22.158
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.8%
+Disk Read/Write: 11066968064/3719730688 bytes
+Network Sent/Recv: 26589469/219717089 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:27:22.144
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.9%
+Disk Read/Write: 11067066368/3722462720 bytes
+Network Sent/Recv: 26647426/220725173 bytes
+=================================
+15
+Good job!selected delay time is=
+ 2000
+the bar showing time: 2024-07-06 10:28:22.208
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.1%
+Disk Read/Write: 11068385280/3734595584 bytes
+Network Sent/Recv: 26736955/222199937 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:29:22.217
+=================================
+CPU Usage: 0.0%
+Memory Usage: 49.6%
+Disk Read/Write: 11069175808/3756935168 bytes
+Network Sent/Recv: 26904465/224218495 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:30:22.247
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.9%
+Disk Read/Write: 11070580736/3769563136 bytes
+Network Sent/Recv: 27030674/225611779 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:31:22.243
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.3%
+Disk Read/Write: 11071176704/3772942336 bytes
+Network Sent/Recv: 27105211/226890829 bytes
+=================================
+[Finished in 388.1s]
+=======================================================================================================
+Run 7th
+System start time: 2024-07-06 10:32:16.073
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:33:16.203
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.5%
+Disk Read/Write: 11072356864/3783776256 bytes
+Network Sent/Recv: 27309034/229327681 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:34:16.316
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.4%
+Disk Read/Write: 11072356864/3785824256 bytes
+Network Sent/Recv: 27364195/230651279 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:35:16.352
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.0%
+Disk Read/Write: 11072520704/3788818432 bytes
+Network Sent/Recv: 27442241/231986032 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:36:16.367
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.0%
+Disk Read/Write: 11072667136/3793176576 bytes
+Network Sent/Recv: 27514490/233366357 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:37:16.367
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.0%
+Disk Read/Write: 11072912896/3796559872 bytes
+Network Sent/Recv: 27593122/234705072 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:38:16.342
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.0%
+Disk Read/Write: 11072994816/3799160832 bytes
+Network Sent/Recv: 27668885/236001790 bytes
+=================================
+[Finished in 380.0s]
+=======================================================================================================
+Run 8th
+System start time: 2024-07-06 10:38:59.024
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:39:59.251
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.0%
+Disk Read/Write: 11073273344/3806693376 bytes
+Network Sent/Recv: 27861890/237973104 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:40:59.271
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.0%
+Disk Read/Write: 11083282944/3815241216 bytes
+Network Sent/Recv: 27946465/239125617 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:41:59.290
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.1%
+Disk Read/Write: 11083364864/3817223680 bytes
+Network Sent/Recv: 28006790/240368170 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:42:59.328
+=================================
+CPU Usage: 0.0%
+Memory Usage: 46.4%
+Disk Read/Write: 11083414528/3824338432 bytes
+Network Sent/Recv: 28074177/241692731 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:43:59.325
+=================================
+CPU Usage: 0.0%
+Memory Usage: 46.3%
+Disk Read/Write: 11083463680/3828491776 bytes
+Network Sent/Recv: 28129425/242701347 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:44:59.230
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.4%
+Disk Read/Write: 11091193344/3845461504 bytes
+Network Sent/Recv: 28287777/244708689 bytes
+=================================
+[Finished in 384.0s]
+=======================================================================================================
+Run 9th
+System start time: 2024-07-06 10:45:36.010
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:46:36.290
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.6%
+Disk Read/Write: 11092110848/3858949632 bytes
+Network Sent/Recv: 28453958/246632572 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:47:36.410
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.6%
+Disk Read/Write: 11092110848/3862607360 bytes
+Network Sent/Recv: 28519751/247815940 bytes
+=================================
+15
+Good job!selected delay time is=
+ 2000
+the bar showing time: 2024-07-06 10:48:36.179
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.6%
+Disk Read/Write: 11092209152/3865011712 bytes
+Network Sent/Recv: 28640964/249049487 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:49:36.314
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.6%
+Disk Read/Write: 11092405760/3871778304 bytes
+Network Sent/Recv: 28943673/250455019 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:50:36.344
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.6%
+Disk Read/Write: 11093363200/3879323136 bytes
+Network Sent/Recv: 29016837/251701124 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:51:36.299
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.5%
+Disk Read/Write: 11093428736/3884144128 bytes
+Network Sent/Recv: 29080895/252915698 bytes
+=================================
+[Finished in 385.6s]
+=======================================================================================================
+Run 10th
+System start time: 2024-07-06 10:52:18.639
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:53:18.858
+=================================
+CPU Usage: 0.0%
+Memory Usage: 46.9%
+Disk Read/Write: 11093797888/3894818304 bytes
+Network Sent/Recv: 29254477/254915256 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:54:18.911
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.5%
+Disk Read/Write: 11094326272/3914061312 bytes
+Network Sent/Recv: 29414424/256309540 bytes
+=================================
+15
+Good job!
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:55:18.948
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.1%
+Disk Read/Write: 11095440384/3928872448 bytes
+Network Sent/Recv: 29534808/257693730 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:56:18.928
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.8%
+Disk Read/Write: 11101693440/3937638400 bytes
+Network Sent/Recv: 29617941/259292520 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:57:18.938
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.8%
+Disk Read/Write: 11104826880/3948644352 bytes
+Network Sent/Recv: 29678135/260364065 bytes
+=================================
+15
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-06 10:58:18.937
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.1%
+Disk Read/Write: 11105546752/3957708800 bytes
+Network Sent/Recv: 29779711/261875887 bytes
+=================================
+[Finished in 386.2s]
+===================================================================
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Selected time=2 minute
+Run 1st
+System start time: 2024-07-07 08:54:03.340
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 08:56:04.000
+=================================
+CPU Usage: 0.0%
+Memory Usage: 49.8%
+Disk Read/Write: 25047904256/10019755520 bytes
+Network Sent/Recv: 56933178/727241678 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 08:58:04.039
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.2%
+Disk Read/Write: 25056963072/10032244224 bytes
+Network Sent/Recv: 57112678/731928924 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:00:04.069
+=================================
+CPU Usage: 0.0%
+Memory Usage: 46.9%
+Disk Read/Write: 25063574016/10040276480 bytes
+Network Sent/Recv: 57258033/736393854 bytes
+=================================
+[Finished in 407.4s]
+=======================================================================================================
+Run 2nd
+System start time: 2024-07-07 09:01:12.110
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:03:12.771
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.7%
+Disk Read/Write: 25100241920/10065845760 bytes
+Network Sent/Recv: 57587256/743302369 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:05:12.832
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.7%
+Disk Read/Write: 25100590080/10072485376 bytes
+Network Sent/Recv: 57798286/748031646 bytes
+=================================
+[Finished in 383.1s]
+=======================================================================================================
+Run 3rd
+System start time: 2024-07-07 09:08:01.147
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:10:01.746
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.9%
+Disk Read/Write: 25107627008/10111921664 bytes
+Network Sent/Recv: 58306657/760134162 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:12:01.780
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.5%
+Disk Read/Write: 25109139456/10145772032 bytes
+Network Sent/Recv: 58595463/764777404 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:14:01.776
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.6%
+Disk Read/Write: 25110128640/10158227968 bytes
+Network Sent/Recv: 58759674/769450804 bytes
+=================================
+[Finished in 380.8s]
+=======================================================================================================
+Run 4th
+System start time: 2024-07-07 09:14:43.060
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:16:43.725
+=================================
+CPU Usage: 0.0%
+Memory Usage: 46.8%
+Disk Read/Write: 25112611328/10202157568 bytes
+Network Sent/Recv: 59044038/776344805 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:18:43.760
+=================================
+CPU Usage: 0.0%
+Memory Usage: 46.8%
+Disk Read/Write: 25113275392/10211992064 bytes
+Network Sent/Recv: 59228188/781288436 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:20:43.757
+=================================
+CPU Usage: 0.0%
+Memory Usage: 46.9%
+Disk Read/Write: 25113398272/10218959360 bytes
+Network Sent/Recv: 59379749/785822979 bytes
+=================================
+[Finished in 386.7s]
+=======================================================================================================
+Run 5th
+System start time: 2024-07-07 09:21:18.464
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:23:19.039
+=================================
+CPU Usage: 0.0%
+Memory Usage: 46.9%
+Disk Read/Write: 25114954752/10234438144 bytes
+Network Sent/Recv: 59695564/792435526 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:25:19.153
+=================================
+CPU Usage: 0.0%
+Memory Usage: 46.9%
+Disk Read/Write: 25115028480/10241692160 bytes
+Network Sent/Recv: 59864230/797471703 bytes
+=================================
+[Finished in 375.7s]
+=======================================================================================================
+Run 6th
+System start time: 2024-07-07 09:27:50.182
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:29:50.842
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.0%
+Disk Read/Write: 25126150656/10271708160 bytes
+Network Sent/Recv: 60266905/808714570 bytes
+=================================
+30
+Blink more oftenselected delay time is=
+ 2000
+the bar showing time: 2024-07-07 09:31:50.892
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.0%
+Disk Read/Write: 25126400512/10276971520 bytes
+Network Sent/Recv: 60417788/813259002 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:33:50.866
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.0%
+Disk Read/Write: 25127625728/10288636928 bytes
+Network Sent/Recv: 60625578/818923430 bytes
+=================================
+[Finished in 399.7s]
+=======================================================================================================
+Run 7th
+System start time: 2024-07-07 09:34:50.243
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:36:50.896
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.9%
+Disk Read/Write: 25129598976/10320610816 bytes
+Network Sent/Recv: 61037790/826992366 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:38:50.897
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.5%
+Disk Read/Write: 25135863808/10340046336 bytes
+Network Sent/Recv: 61218564/832205962 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:40:50.960
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.5%
+Disk Read/Write: 25136158720/10347062784 bytes
+Network Sent/Recv: 61387443/837685100 bytes
+=================================
+[Finished in 382.1s]
+=======================================================================================================
+Run 8th
+System start time: 2024-07-07 09:41:26.990
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:43:27.674
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.2%
+Disk Read/Write: 25137084928/10381510144 bytes
+Network Sent/Recv: 61669575/844458667 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:45:27.649
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.2%
+Disk Read/Write: 25137347072/10390275584 bytes
+Network Sent/Recv: 61861734/849741833 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:47:27.709
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.4%
+Disk Read/Write: 25139756032/10411940352 bytes
+Network Sent/Recv: 62159868/854985694 bytes
+=================================
+[Finished in 385.4s]
+=======================================================================================================
+Run 9th
+System start time: 2024-07-07 09:48:13.776
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:50:14.378
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.5%
+Disk Read/Write: 25140547584/10425932288 bytes
+Network Sent/Recv: 62472513/861858741 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:52:14.357
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.4%
+Disk Read/Write: 25140892160/10434415616 bytes
+Network Sent/Recv: 62635459/866936850 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 09:54:14.477
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.5%
+Disk Read/Write: 25141072384/10440920064 bytes
+Network Sent/Recv: 62838095/872138571 bytes
+=================================
+[Finished in 379.0s]
+Run 10th
+System start time: 2024-07-07 11:53:36.322
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:55:36.973
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.4%
+Disk Read/Write: 25619901440/12101588992 bytes
+Network Sent/Recv: 85454197/1309326380 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:57:59.161
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.3%
+Disk Read/Write: 25620081664/12109916160 bytes
+Network Sent/Recv: 85717056/1313840077 bytes
+=================================
+30
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:59:37.000
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.3%
+Disk Read/Write: 25621031936/12117825536 bytes
+Network Sent/Recv: 86002601/1317075031 bytes
+=================================
+[Finished in 434.3s]
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Selected time=3 minute
+Run 1st
+System start time: 2024-07-07 10:45:53.498
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 10:48:54.042
+=================================
+CPU Usage: 0.0%
+Memory Usage: 49.6%
+Disk Read/Write: 25573060096/11524551168 bytes
+Network Sent/Recv: 77076665/1163455380 bytes
+=================================
+[Finished in 376.2s]
+=======================================================================================================
+Run 2nd
+System start time: 2024-07-07 10:52:19.671
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 10:55:20.261
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.5%
+Disk Read/Write: 25576156672/11610710528 bytes
+Network Sent/Recv: 78561799/1179670633 bytes
+=================================
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 10:58:20.345
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.1%
+Disk Read/Write: 25582615040/11646464512 bytes
+Network Sent/Recv: 79010790/1190977172 bytes
+=================================
+[Finished in 380.7s]
+=======================================================================================================
+Run 3rd
+System start time: 2024-07-07 10:58:55.871
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:01:56.416
+=================================
+CPU Usage: 0.0%
+Memory Usage: 46.6%
+Disk Read/Write: 25584339968/11667047424 bytes
+Network Sent/Recv: 79349968/1198016197 bytes
+=================================
+[Finished in 372.7s]
+
+=======================================================================================================
+Run 4th
+System start time: 2024-07-07 11:05:22.333
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:08:22.931
+=================================
+CPU Usage: 0.0%
+Memory Usage: 46.8%
+Disk Read/Write: 25588940800/11715233280 bytes
+Network Sent/Recv: 80102897/1215654825 bytes
+=================================
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:11:22.960
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.5%
+Disk Read/Write: 25590137856/11732104704 bytes
+Network Sent/Recv: 80403335/1221680059 bytes
+=================================
+[Finished in 389.4s]
+=======================================================================================================
+Run 5th
+System start time: 2024-07-07 11:12:09.360
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:15:10.119
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.8%
+Disk Read/Write: 25601014272/11754968576 bytes
+Network Sent/Recv: 80823113/1229394878 bytes
+=================================
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:18:10.034
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.1%
+Disk Read/Write: 25602586112/11843991040 bytes
+Network Sent/Recv: 81222996/1235532780 bytes
+=================================
+[Finished in 386.9s]
+=======================================================================================================
+Run 6th
+System start time: 2024-07-07 11:19:18.399
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:22:19.058
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.4%
+Disk Read/Write: 25605728768/11865814528 bytes
+Network Sent/Recv: 81750323/1243636606 bytes
+=================================
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:25:19.007
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.3%
+Disk Read/Write: 25605896704/11875448320 bytes
+Network Sent/Recv: 82046248/1249440019 bytes
+=================================
+[Finished in 412.5s]
+=======================================================================================================
+Run 7th
+System start time: 2024-07-07 11:26:15.647
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:29:16.227
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.5%
+Disk Read/Write: 25607887872/11899024896 bytes
+Network Sent/Recv: 82433852/1257225276 bytes
+=================================
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:32:16.301
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.7%
+Disk Read/Write: 25609359360/11917494272 bytes
+Network Sent/Recv: 82770370/1263297735 bytes
+=================================
+[Finished in 378.7s]
+=======================================================================================================
+Run 8th
+System start time: 2024-07-07 11:32:50.446
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:35:51.245
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.7%
+Disk Read/Write: 25609761280/11935410176 bytes
+Network Sent/Recv: 83158826/1270376467 bytes
+=================================
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:38:51.144
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.3%
+Disk Read/Write: 25610465792/11959527424 bytes
+Network Sent/Recv: 83513176/1276353644 bytes
+=================================
+[Finished in 385.8s]
+=======================================================================================================
+Run 9th
+System start time: 2024-07-07 11:39:32.189
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:42:32.857
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.8%
+Disk Read/Write: 25614070272/12005353472 bytes
+Network Sent/Recv: 84004544/1283730442 bytes
+=================================
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:45:32.903
+=================================
+CPU Usage: 0.0%
+Memory Usage: 48.9%
+Disk Read/Write: 25614715392/12019349504 bytes
+Network Sent/Recv: 84277494/1289559222 bytes
+=================================
+[Finished in 391.8s]
+=========================================================================
+Run 10th
+System start time: 2024-07-07 11:46:33.353
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:49:34.002
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.0%
+Disk Read/Write: 25617362944/12057704448 bytes
+Network Sent/Recv: 84824242/1297476065 bytes
+=================================
+45
+Blink more often
+selected delay time is= 2000
+the bar showing time: 2024-07-07 11:52:34.208
+=================================
+CPU Usage: 0.0%
+Memory Usage: 47.3%
+Disk Read/Write: 25619502592/12087363584 bytes
+Network Sent/Recv: 85134759/1303347139 bytes
+=================================
+[Finished in 405.8s]
+
+
+
+
